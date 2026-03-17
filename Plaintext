@@ -1,0 +1,7 @@
+friday-assistant/
+├── main.py              # The FastAPI Brain
+├── agent.py             # LangGraph Logic (The "Thinking" part)
+├── database.py          # Supabase/pgvector Memory connection
+├── requirements.txt     # Dependencies
+├── Dockerfile           # Deployment container
+└── .env                 # API Keys (Keep this private!)
